@@ -4,7 +4,7 @@ info:
   version: 1.0.0
   license:
     name: MIT
-    url: https://github.com/A-Technologies-Holdings/melaninmap-webmcp/blob/main/LICENSE
+    url: https://github.com/melanin-map/melaninmap-webmcp/blob/main/LICENSE
   description: |
     The HTTP surface — seven endpoints — behind the five WebMCP tools
     registered by melaninmap.app. Published so an agent author can read the contract without
